@@ -1,4 +1,4 @@
-Last updated on 2026-12-16 11:09:03
+Last updated on 2026-12-17 04:49:47
 # Awesome MiniMax H3
 
 ![Awesome MiniMax H3 cover](./assets/awesome-minimax-h3-cover.png)
